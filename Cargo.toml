@@ -1,6 +1,6 @@
 [package]
 name = "octobuild"
-version = "2.0.0"
+version = "2.0.1"
 authors = [
     "Artem V. Navrotskiy <bozaro@users.noreply.github.com>",
     "Marat Radchenko <marat@slonopotamus.org>",

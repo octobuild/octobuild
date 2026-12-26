@@ -1,7 +1,7 @@
 = Changelog
 :icons: font
 
-== Unreleased
+== 2.0.1
 
 - Fix `octo_agent` crashing at startup under Wine: the Windows service table passed to `StartServiceCtrlDispatcherW` was not terminated with a NULL entry, so the callee read past it
 
